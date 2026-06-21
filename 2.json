@@ -1,0 +1,10 @@
+{
+  "name": "Vishwajit Rane",
+  "description": "Minister - MetaPoliticals NFT",
+  "image": "https://cdn.jsdelivr.net/gh/jagruti892/metapoliticals-images@main/Vishwajit%20Rane.png",
+  "attributes": [
+    {"trait_type": "Role", "value": "Minister"},
+    {"trait_type": "Party", "value": "BJP"},
+    {"trait_type": "Election Year", "value": "2026"}
+  ]
+}
