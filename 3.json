@@ -1,0 +1,10 @@
+{
+  "name": "Michael Lobo",
+  "description": "MLA - MetaPoliticals NFT",
+  "image": "https://cdn.jsdelivr.net/gh/jagruti892/metapoliticals-images@main/lobo.png",
+  "attributes": [
+    {"trait_type": "Role", "value": "MLA"},
+    {"trait_type": "Party", "value": "BJP"},
+    {"trait_type": "Election Year", "value": "2026"}
+  ]
+}
