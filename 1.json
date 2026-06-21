@@ -1,0 +1,10 @@
+{
+  "name": "Pramod Sawant",
+  "description": "Chief Minister of Goa - MetaPoliticals NFT",
+  "image": "https://cdn.jsdelivr.net/gh/jagruti892/metapoliticals-images@main/PromodSawant.png",
+  "attributes": [
+    {"trait_type": "Role", "value": "Chief Minister"},
+    {"trait_type": "Party", "value": "BJP"},
+    {"trait_type": "Election Year", "value": "2026"}
+  ]
+}
